@@ -1,4 +1,4 @@
-<h1 align="center">Imad Abu Shammah</h1>
+<h1 align="center">Algebrainx</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2D7DD2&center=true&vCenter=true&width=640&lines=AI+Engineer+%26+SAP+Developer;AWS+Cloud+Engineer;Mobile+App+Developer+%E2%80%94+iOS+%26+Android;RAG+pipelines+%E2%80%A2+Agents+%E2%80%A2+MCP" />
@@ -42,15 +42,6 @@
 ---
 
 ### Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=algebrainx&show_icons=true&count_private=true&hide_border=true&title_color=2d7dd2&icon_color=2d7dd2&text_color=808080&bg_color=00000000" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=algebrainx&layout=compact&langs_count=8&hide_border=true&title_color=2d7dd2&text_color=808080&bg_color=00000000" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=algebrainx&hide_border=true&ring=2d7dd2&fire=2d7dd2&currStreakLabel=2d7dd2&background=00000000&stroke=80808040&dates=808080&sideLabels=808080&currStreakNum=808080&sideNums=808080" />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/algebrainx/algebrainx/output/github-snake-dark.svg" />
