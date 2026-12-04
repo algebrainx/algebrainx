@@ -63,6 +63,6 @@ Apps I built for clients and published in the App Store and Google Play.
 
 ### Background
 
-Six years in enterprise IT, five of them in the automotive industry — payroll
-systems, SAP development, data warehousing, and moving legacy applications into
-the cloud. The last two years focused on machine learning and AI.
+Nine years of professional experience in enterprise IT, five of them in the automotive industry — payroll
+systems, SAP development, data warehousing, and moving legacy applications into the cloud. The last two years
+focused on machine learning and AI.
