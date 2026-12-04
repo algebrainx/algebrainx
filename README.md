@@ -25,7 +25,7 @@
 
 ### Published mobile apps
 
-Apps I built and published in the App Store and Google Play.
+Apps I built for clients and published in the App Store and Google Play.
 
 | App | What it does | Get it |
 |---|---|---|
