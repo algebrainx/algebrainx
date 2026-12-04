@@ -23,6 +23,18 @@
 
 ---
 
+### Published mobile apps
+
+Apps I built and published in the App Store and Google Play.
+
+| App | What it does | Get it |
+|---|---|---|
+| **Hazaltin Gold Live** | Live gold prices, wallet and Zakat calculator | [App Store](https://apps.apple.com/us/app/hazaltin-gold-live/id6769362531) · [Google Play](https://play.google.com/store/apps/details?id=com.hazaltin.app) · [Website](https://hazaltin.com/) |
+| **Murat-Lamm App** | Order fresh meat online | [App Store](https://apps.apple.com/de/app/murat-lamm-app/id6741773275) · [Google Play](https://play.google.com/store/apps/details?id=com.muratlamm.muratlammappm) |
+| **SV Fellbach App** | Club app to reserve pitches, changing rooms, rooms and cameras | [Google Play](https://play.google.com/store/apps/details?id=de.svfellbach.sv_fellbach_app) |
+
+---
+
 ### Stack
 
 <p align="center">
